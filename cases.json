@@ -1,0 +1,156 @@
+[
+ {
+  "id": "20250108000000_182",
+  "ph": "PHerc0139",
+  "ij": [
+   182,
+   170
+  ],
+  "mesh": "PHerc0139/segments/20250108000000-w025_2025010863/mesh/20250108000000-on-20250728140407-9.362um.tifxyz",
+  "surface": "PHerc0139/representations/predictions/surfaces/20250728140407-surface-20260413222639-surface-m7-L0-th0.2.zarr/0",
+  "ct": "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0"
+ },
+ {
+  "id": "20250108000000_199",
+  "ph": "PHerc0139",
+  "ij": [
+   199,
+   153
+  ],
+  "mesh": "PHerc0139/segments/20250108000000-w025_2025010863/mesh/20250108000000-on-20250728140407-9.362um.tifxyz",
+  "surface": "PHerc0139/representations/predictions/surfaces/20250728140407-surface-20260413222639-surface-m7-L0-th0.2.zarr/0",
+  "ct": "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0"
+ },
+ {
+  "id": "20250108000001_186",
+  "ph": "PHerc0139",
+  "ij": [
+   186,
+   183
+  ],
+  "mesh": "PHerc0139/segments/20250108000001-w026_2025010854/mesh/20250108000001-on-20250728140407-9.362um.tifxyz",
+  "surface": "PHerc0139/representations/predictions/surfaces/20250728140407-surface-20260413222639-surface-m7-L0-th0.2.zarr/0",
+  "ct": "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0"
+ },
+ {
+  "id": "20250108000001_203",
+  "ph": "PHerc0139",
+  "ij": [
+   203,
+   166
+  ],
+  "mesh": "PHerc0139/segments/20250108000001-w026_2025010854/mesh/20250108000001-on-20250728140407-9.362um.tifxyz",
+  "surface": "PHerc0139/representations/predictions/surfaces/20250728140407-surface-20260413222639-surface-m7-L0-th0.2.zarr/0",
+  "ct": "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0"
+ },
+ {
+  "id": "20251028213516_54",
+  "ph": "PHerc0800",
+  "ij": [
+   54,
+   56
+  ],
+  "mesh": "PHerc0800/segments/20251028213516-auto_grown_20251028213516907/mesh/20251028213516-on-20250521135224-8.64um.tifxyz",
+  "surface": "PHerc0800/representations/predictions/surfaces/20250521135224-surface-20260413222639-surface-m7-L0-th0.2.zarr/0",
+  "ct": "PHerc0800/volumes/20250521135224-8.640um-1.2m-116keV-masked.zarr/0"
+ },
+ {
+  "id": "20251028213516_66",
+  "ph": "PHerc0800",
+  "ij": [
+   66,
+   63
+  ],
+  "mesh": "PHerc0800/segments/20251028213516-auto_grown_20251028213516907/mesh/20251028213516-on-20250521135224-8.64um.tifxyz",
+  "surface": "PHerc0800/representations/predictions/surfaces/20250521135224-surface-20260413222639-surface-m7-L0-th0.2.zarr/0",
+  "ct": "PHerc0800/volumes/20250521135224-8.640um-1.2m-116keV-masked.zarr/0"
+ },
+ {
+  "id": "20251028220955_52",
+  "ph": "PHerc0800",
+  "ij": [
+   52,
+   52
+  ],
+  "mesh": "PHerc0800/segments/20251028220955-auto_grown_20251028220955262/mesh/20251028220955-on-20250521135224-8.64um.tifxyz",
+  "surface": "PHerc0800/representations/predictions/surfaces/20250521135224-surface-20260413222639-surface-m7-L0-th0.2.zarr/0",
+  "ct": "PHerc0800/volumes/20250521135224-8.640um-1.2m-116keV-masked.zarr/0"
+ },
+ {
+  "id": "20251028220955_64",
+  "ph": "PHerc0800",
+  "ij": [
+   64,
+   59
+  ],
+  "mesh": "PHerc0800/segments/20251028220955-auto_grown_20251028220955262/mesh/20251028220955-on-20250521135224-8.64um.tifxyz",
+  "surface": "PHerc0800/representations/predictions/surfaces/20250521135224-surface-20260413222639-surface-m7-L0-th0.2.zarr/0",
+  "ct": "PHerc0800/volumes/20250521135224-8.640um-1.2m-116keV-masked.zarr/0"
+ },
+ {
+  "id": "20251028225813_57",
+  "ph": "PHerc0800",
+  "ij": [
+   57,
+   56
+  ],
+  "mesh": "PHerc0800/segments/20251028225813-auto_grown_20251028225813045/mesh/20251028225813-on-20250521135224-8.64um.tifxyz",
+  "surface": "PHerc0800/representations/predictions/surfaces/20250521135224-surface-20260413222639-surface-m7-L0-th0.2.zarr/0",
+  "ct": "PHerc0800/volumes/20250521135224-8.640um-1.2m-116keV-masked.zarr/0"
+ },
+ {
+  "id": "20251028225813_69",
+  "ph": "PHerc0800",
+  "ij": [
+   69,
+   63
+  ],
+  "mesh": "PHerc0800/segments/20251028225813-auto_grown_20251028225813045/mesh/20251028225813-on-20250521135224-8.64um.tifxyz",
+  "surface": "PHerc0800/representations/predictions/surfaces/20250521135224-surface-20260413222639-surface-m7-L0-th0.2.zarr/0",
+  "ct": "PHerc0800/volumes/20250521135224-8.640um-1.2m-116keV-masked.zarr/0"
+ },
+ {
+  "id": "20260928183143_114",
+  "ph": "PHerc1447",
+  "ij": [
+   114,
+   202
+  ],
+  "mesh": "PHerc1447/segments/20260928183143-w058/mesh/20260928183143-on-20250521151220-8.64um.tifxyz",
+  "surface": "PHerc1447/representations/predictions/surfaces/20250521151220-surface-20260413222639-surface-m7-L0-th0.2.zarr/0",
+  "ct": "PHerc1447/volumes/20250521151220-8.640um-1.2m-116keV-masked.zarr/0"
+ },
+ {
+  "id": "20260928183143_131",
+  "ph": "PHerc1447",
+  "ij": [
+   131,
+   185
+  ],
+  "mesh": "PHerc1447/segments/20260928183143-w058/mesh/20260928183143-on-20250521151220-8.64um.tifxyz",
+  "surface": "PHerc1447/representations/predictions/surfaces/20250521151220-surface-20260413222639-surface-m7-L0-th0.2.zarr/0",
+  "ct": "PHerc1447/volumes/20250521151220-8.640um-1.2m-116keV-masked.zarr/0"
+ },
+ {
+  "id": "20260928183144_115",
+  "ph": "PHerc1447",
+  "ij": [
+   115,
+   210
+  ],
+  "mesh": "PHerc1447/segments/20260928183144-w060/mesh/20260928183144-on-20250521151220-8.64um.tifxyz",
+  "surface": "PHerc1447/representations/predictions/surfaces/20250521151220-surface-20260413222639-surface-m7-L0-th0.2.zarr/0",
+  "ct": "PHerc1447/volumes/20250521151220-8.640um-1.2m-116keV-masked.zarr/0"
+ },
+ {
+  "id": "20260928183144_132",
+  "ph": "PHerc1447",
+  "ij": [
+   132,
+   193
+  ],
+  "mesh": "PHerc1447/segments/20260928183144-w060/mesh/20260928183144-on-20250521151220-8.64um.tifxyz",
+  "surface": "PHerc1447/representations/predictions/surfaces/20250521151220-surface-20260413222639-surface-m7-L0-th0.2.zarr/0",
+  "ct": "PHerc1447/volumes/20250521151220-8.640um-1.2m-116keV-masked.zarr/0"
+ }
+]
