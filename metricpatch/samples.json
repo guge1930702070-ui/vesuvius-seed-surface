@@ -1,0 +1,22 @@
+{
+  "20250611171318-t2": {
+    "mesh": "PHerc0500P2/segments/20250611171318-z_dbg_gen_00440_inp_hr/mesh/20250611171318-on-20250820143440-9.362um-t2.tifxyz",
+    "ct": "PHerc0500P2/volumes/20250820143440-9.362um-1.2m-113keV-masked.zarr/0"
+  },
+  "20250611171318": {
+    "mesh": "PHerc0500P2/segments/20250611171318-z_dbg_gen_00440_inp_hr/mesh/20250611171318-on-20250820143440-9.362um.tifxyz",
+    "ct": "PHerc0500P2/volumes/20250820143440-9.362um-1.2m-113keV-masked.zarr/0"
+  },
+  "20250108000000": {
+    "mesh": "PHerc0139/segments/20250108000000-w025_2025010863/mesh/20250108000000-on-20250728140407-9.362um.tifxyz",
+    "ct": "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0"
+  },
+  "20251028220955": {
+    "mesh": "PHerc0800/segments/20251028220955-auto_grown_20251028220955262/mesh/20251028220955-on-20250521135224-8.64um.tifxyz",
+    "ct": "PHerc0800/volumes/20250521135224-8.640um-1.2m-116keV-masked.zarr/0"
+  },
+  "20260928183144": {
+    "mesh": "PHerc1447/segments/20260928183144-w060/mesh/20260928183144-on-20250521151220-8.64um.tifxyz",
+    "ct": "PHerc1447/volumes/20250521151220-8.640um-1.2m-116keV-masked.zarr/0"
+  }
+}

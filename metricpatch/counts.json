@@ -1,0 +1,33 @@
+{
+  "20250611171318-t2": {
+    "total": 396,
+    "missing": 247,
+    "accepted": 79,
+    "abrupt step": 70
+  },
+  "20250611171318": {
+    "total": 80,
+    "missing": 73,
+    "abrupt step": 6,
+    "accepted": 1
+  },
+  "20250108000000": {
+    "total": 462,
+    "missing": 113,
+    "accepted": 347,
+    "abrupt step": 1,
+    "collapsed face": 1
+  },
+  "20251028220955": {
+    "total": 36,
+    "missing": 26,
+    "accepted": 10
+  },
+  "20260928183144": {
+    "total": 364,
+    "missing": 112,
+    "accepted": 226,
+    "abrupt step": 19,
+    "sharp turn": 7
+  }
+}
